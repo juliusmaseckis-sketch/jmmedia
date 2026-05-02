@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Your Name | Video Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO (REEL) -->
+<section class="hero">
+  <iframe 
+    src="https://player.vimeo.com/video/YOUR_VIDEO_ID" 
+    frameborder="0" 
+    allow="autoplay; fullscreen" 
+    allowfullscreen>
+  </iframe>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects">
+  <h2>Selected Work</h2>
+
+  <div class="grid">
+    <iframe src="https://player.vimeo.com/video/VIDEO1"></iframe>
+    <iframe src="https://player.vimeo.com/video/VIDEO2"></iframe>
+    <iframe src="https://player.vimeo.com/video/VIDEO3"></iframe>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+</section>
+
+
+</body>
+</html>
